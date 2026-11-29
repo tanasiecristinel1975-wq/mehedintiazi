@@ -217,7 +217,7 @@ document.addEventListener('DOMContentLoaded', function () {
         flex-shrink:0; font-size:14px; color:#fff;
       ">&#9654;</button>
       <audio id="radio-audio" preload="none">
-        <source src="http://radio.mehedintiazi.ro/radio" type="audio/mpeg" />
+        <source src="https://radio.mehedintiazi.ro/radio" type="audio/mpeg" />
       </audio>
     </div>
   `;
