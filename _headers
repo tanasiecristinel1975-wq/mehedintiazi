@@ -61,3 +61,7 @@
 # Security.txt - cache 1 zi
 /.well-known/security.txt
   Cache-Control: public, max-age=86400
+
+/radio.m3u
+  Content-Type: audio/x-mpegurl
+  Content-Disposition: inline; filename="radio-mehedintiazi.m3u"
